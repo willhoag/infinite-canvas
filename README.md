@@ -1,3 +1,13 @@
+## Project retired / unmaintained
+
+This project is no longer maintained. No further updates or security fixes are planned.
+
+The legacy build and test tools are no longer maintained here.
+
+For pan and zoom, use the Canvas 2D transform API and Pointer Events, or a maintained canvas library.
+
+---
+
 # infinite-canvas
 
 an infinite html5 canvas
